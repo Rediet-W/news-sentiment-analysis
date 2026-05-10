@@ -6,4 +6,3 @@ nltk
 scikit-learn
 scipy
 wordcloud
-talib
